@@ -1,0 +1,10 @@
+D:\Tugas Kuliah\Semester6\SISTER\game-thread_22sa11a107\game-thread_22sa11a107\bin\Debug\game-thread_22sa11a107.exe.config
+D:\Tugas Kuliah\Semester6\SISTER\game-thread_22sa11a107\game-thread_22sa11a107\bin\Debug\game-thread_22sa11a107.exe
+D:\Tugas Kuliah\Semester6\SISTER\game-thread_22sa11a107\game-thread_22sa11a107\bin\Debug\game-thread_22sa11a107.pdb
+D:\Tugas Kuliah\Semester6\SISTER\game-thread_22sa11a107\game-thread_22sa11a107\obj\Debug\game-thread_22sa11a107.csproj.AssemblyReference.cache
+D:\Tugas Kuliah\Semester6\SISTER\game-thread_22sa11a107\game-thread_22sa11a107\obj\Debug\game_thread_22sa11a107.Form1.resources
+D:\Tugas Kuliah\Semester6\SISTER\game-thread_22sa11a107\game-thread_22sa11a107\obj\Debug\game_thread_22sa11a107.Properties.Resources.resources
+D:\Tugas Kuliah\Semester6\SISTER\game-thread_22sa11a107\game-thread_22sa11a107\obj\Debug\game-thread_22sa11a107.csproj.GenerateResource.cache
+D:\Tugas Kuliah\Semester6\SISTER\game-thread_22sa11a107\game-thread_22sa11a107\obj\Debug\game-thread_22sa11a107.csproj.CoreCompileInputs.cache
+D:\Tugas Kuliah\Semester6\SISTER\game-thread_22sa11a107\game-thread_22sa11a107\obj\Debug\game-thread_22sa11a107.exe
+D:\Tugas Kuliah\Semester6\SISTER\game-thread_22sa11a107\game-thread_22sa11a107\obj\Debug\game-thread_22sa11a107.pdb
